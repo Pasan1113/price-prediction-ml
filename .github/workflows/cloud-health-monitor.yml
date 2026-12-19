@@ -1,0 +1,34 @@
+name: Cloud ML Health Monitor
+
+on:
+  schedule:
+    # 18:15 UTC = 23:45 Sri Lanka time, after regular daily and Sunday training windows.
+    - cron: '15 18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: agrilanka-ml-monitor
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository snapshot
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Test monitor safety checks
+        run: python -m unittest -v test_cloud_monitor
+      - name: Check deployed API and repository alignment
+        run: python scripts/monitor_cloud.py --summary "$GITHUB_STEP_SUMMARY"
