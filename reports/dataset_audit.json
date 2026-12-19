@@ -1,0 +1,12 @@
+{
+  "records": 1443,
+  "start_date": "2023-01-05",
+  "end_date": "2026-12-17",
+  "same_day_observations": 805,
+  "carried_forward": 638,
+  "flagged_interpolated": 32,
+  "historical_cutoff": "2026-11-23",
+  "retrospective_test_start": "2026-02-13",
+  "sha256": "63c30118270944ad25ac2372dcd305f1139210b298f707e1ac926f394cf5a675",
+  "sklearn_version": "1.8.0"
+}

@@ -1,0 +1,5 @@
+# Local training, evaluation, and tests (use Python 3.12).
+-r requirements-runtime.txt
+matplotlib==3.10.8
+httpx==0.28.1
+tzdata==2026.6

@@ -1,0 +1,9 @@
+# API-only dependencies; match the training environment's model serializer stack.
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+scikit-learn==1.8.0
+joblib==1.5.3
+threadpoolctl==3.6.0
+fastapi==0.141.1
+uvicorn==0.52.1

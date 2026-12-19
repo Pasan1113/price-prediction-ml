@@ -1,0 +1,84 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_history (test_final.FinalTests.test_history) ... 2026-12-18 23:06:41,868 | INFO | HTTP Request: GET http://testserver/api/history/Tomato?days=7 "HTTP/1.1 200 OK"
+2026-12-18 23:06:41,876 | INFO | HTTP Request: GET http://testserver/api/history/Tomato?days=30 "HTTP/1.1 200 OK"
+2026-12-18 23:06:41,885 | INFO | HTTP Request: GET http://testserver/api/history/Tomato?days=90 "HTTP/1.1 200 OK"
+2026-12-18 23:06:41,892 | INFO | HTTP Request: GET http://testserver/api/history/Carrot?days=7 "HTTP/1.1 200 OK"
+2026-12-18 23:06:41,902 | INFO | HTTP Request: GET http://testserver/api/history/Carrot?days=30 "HTTP/1.1 200 OK"
+2026-12-18 23:06:41,917 | INFO | HTTP Request: GET http://testserver/api/history/Carrot?days=90 "HTTP/1.1 200 OK"
+2026-12-18 23:06:41,925 | INFO | HTTP Request: GET http://testserver/api/history/Beans?days=7 "HTTP/1.1 200 OK"
+2026-12-18 23:06:41,931 | INFO | HTTP Request: GET http://testserver/api/history/Beans?days=30 "HTTP/1.1 200 OK"
+2026-12-18 23:06:41,939 | INFO | HTTP Request: GET http://testserver/api/history/Beans?days=90 "HTTP/1.1 200 OK"
+2026-12-18 23:06:41,952 | INFO | HTTP Request: GET http://testserver/api/history/Cabbage?days=7 "HTTP/1.1 200 OK"
+2026-12-18 23:06:41,957 | INFO | HTTP Request: GET http://testserver/api/history/Cabbage?days=30 "HTTP/1.1 200 OK"
+2026-12-18 23:06:41,966 | INFO | HTTP Request: GET http://testserver/api/history/Cabbage?days=90 "HTTP/1.1 200 OK"
+2026-12-18 23:06:41,971 | INFO | HTTP Request: GET http://testserver/api/history/Brinjal?days=7 "HTTP/1.1 200 OK"
+2026-12-18 23:06:42,030 | INFO | HTTP Request: GET http://testserver/api/history/Brinjal?days=30 "HTTP/1.1 200 OK"
+2026-12-18 23:06:42,037 | INFO | HTTP Request: GET http://testserver/api/history/Brinjal?days=90 "HTTP/1.1 200 OK"
+ok
+test_invalid_parameters (test_final.FinalTests.test_invalid_parameters) ... 2026-12-18 23:06:42,044 | INFO | HTTP Request: GET http://testserver/api/predict/Apple "HTTP/1.1 404 Not Found"
+2026-12-18 23:06:42,051 | INFO | HTTP Request: GET http://testserver/api/predict/Tomato?days=3 "HTTP/1.1 400 Bad Request"
+2026-12-18 23:06:42,058 | INFO | HTTP Request: GET http://testserver/api/history/Tomato?days=3 "HTTP/1.1 400 Bad Request"
+ok
+test_labels_and_features_causal (test_final.FinalTests.test_labels_and_features_causal) ... ok
+test_predictions_all_vegetables (test_final.FinalTests.test_predictions_all_vegetables) ... 2026-12-18 23:06:42,373 | INFO | HTTP Request: GET http://testserver/api/predict/Tomato?days=1 "HTTP/1.1 200 OK"
+2026-12-18 23:06:42,423 | INFO | HTTP Request: GET http://testserver/api/predict/Carrot?days=1 "HTTP/1.1 200 OK"
+2026-12-18 23:06:42,552 | INFO | HTTP Request: GET http://testserver/api/predict/Beans?days=1 "HTTP/1.1 200 OK"
+2026-12-18 23:06:42,569 | INFO | HTTP Request: GET http://testserver/api/predict/Cabbage?days=1 "HTTP/1.1 200 OK"
+2026-12-18 23:06:42,607 | INFO | HTTP Request: GET http://testserver/api/predict/Brinjal?days=1 "HTTP/1.1 200 OK"
+2026-12-18 23:06:42,620 | INFO | HTTP Request: GET http://testserver/api/predict/Tomato?days=7 "HTTP/1.1 200 OK"
+2026-12-18 23:06:42,642 | INFO | HTTP Request: GET http://testserver/api/predict/Carrot?days=7 "HTTP/1.1 200 OK"
+2026-12-18 23:06:42,654 | INFO | HTTP Request: GET http://testserver/api/predict/Beans?days=7 "HTTP/1.1 200 OK"
+2026-12-18 23:06:42,665 | INFO | HTTP Request: GET http://testserver/api/predict/Cabbage?days=7 "HTTP/1.1 200 OK"
+2026-12-18 23:06:42,678 | INFO | HTTP Request: GET http://testserver/api/predict/Brinjal?days=7 "HTTP/1.1 200 OK"
+ok
+test_provenance (test_final.FinalTests.test_provenance) ... ok
+test_status (test_final.FinalTests.test_status) ... 2026-12-18 23:06:42,701 | INFO | HTTP Request: GET http://testserver/api/dataset/status "HTTP/1.1 200 OK"
+2026-12-18 23:06:42,709 | INFO | HTTP Request: GET http://testserver/api/models/status "HTTP/1.1 200 OK"
+ok
+test_update_gap_keeps_original (test_final.FinalTests.test_update_gap_keeps_original) ... 2026-12-18 23:06:42,734 | INFO | ==================================================
+2026-12-18 23:06:42,734 | INFO | Dataset update started
+2026-12-18 23:06:42,754 | INFO | Dataset validation successful
+2026-12-18 23:06:42,770 | INFO | Local dataset last date: 2026-12-15
+2026-12-18 23:06:42,777 | INFO | Online dataset last date: 2026-12-17
+2026-12-18 23:06:42,778 | INFO | New records found: 1
+ok
+test_update_success_and_no_change (test_final.FinalTests.test_update_success_and_no_change) ... 2026-12-18 23:06:42,797 | INFO | ==================================================
+2026-12-18 23:06:42,797 | INFO | Dataset update started
+2026-12-18 23:06:42,824 | INFO | Dataset validation successful
+2026-12-18 23:06:42,836 | INFO | Local dataset last date: 2026-12-16
+2026-12-18 23:06:42,846 | INFO | Online dataset last date: 2026-12-17
+2026-12-18 23:06:42,846 | INFO | New records found: 1
+2026-12-18 23:06:42,850 | INFO | Dataset validation successful
+2026-12-18 23:06:42,864 | INFO | Backup created: cleaned_prices_20261218_230642_864209.csv
+2026-12-18 23:06:42,890 | INFO | Previous rows: 1442
+2026-12-18 23:06:42,890 | INFO | New rows: 1
+2026-12-18 23:06:42,890 | INFO | Updated dataset rows: 1443
+2026-12-18 23:06:42,890 | INFO | Latest recorded date: 2026-12-17
+2026-12-18 23:06:42,890 | INFO | Dataset updated successfully
+2026-12-18 23:06:42,907 | INFO | ==================================================
+2026-12-18 23:06:42,907 | INFO | Dataset update started
+2026-12-18 23:06:42,919 | INFO | Dataset validation successful
+2026-12-18 23:06:42,928 | INFO | Local dataset last date: 2026-12-17
+2026-12-18 23:06:42,932 | INFO | Online dataset last date: 2026-12-17
+2026-12-18 23:06:42,933 | INFO | No new data available
+2026-12-18 23:06:42,933 | INFO | Existing dataset is unchanged
+ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.106s
+
+OK
+Historical dataset loaded successfully
+Total rows: 1443
+Latest date: 2026-12-17 00:00:00
+
+Live dataset update status:
+2026-12-18 23:05:21,355 | INFO | Dataset validation successful
+2026-12-18 23:05:21,365 | INFO | Local dataset last date: 2026-12-17
+2026-12-18 23:05:21,365 | INFO | Downloading online dataset...
+2026-12-18 23:05:36,304 | INFO | Downloaded dataset rows: 1443
+2026-12-18 23:05:36,321 | INFO | Online dataset last date: 2026-12-17
+2026-12-18 23:05:36,322 | INFO | No new data available
+2026-12-18 23:05:36,322 | INFO | Existing dataset is unchanged
+2026-12-18 23:05:36,322 | INFO | UPDATE STATUS: NO NEW DATA

@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: agrilanka-price-prediction
+    runtime: python
+    plan: free
+    buildCommand: 'python -m pip install --only-binary=:all: -r requirements-runtime.txt && python verify_cloud.py'
+    startCommand: 'python -m uvicorn app:app --host 0.0.0.0 --port $PORT --workers 1'
+    healthCheckPath: /healthz
+    autoDeployTrigger: commit
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: OPENBLAS_NUM_THREADS
+        value: "1"
+      - key: OMP_NUM_THREADS
+        value: "1"
+      - key: MKL_NUM_THREADS
+        value: "1"

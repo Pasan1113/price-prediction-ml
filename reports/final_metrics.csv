@@ -1,0 +1,11 @@
+vegetable,days,method,parameters,cv_mae,baseline_cv_mae,test_mae,test_rmse,test_mape,test_n,test_baseline_mae,new_mae,new_rmse,new_mape,new_n,new_baseline_mae
+Tomato,1,Gradient Boosting,"{""n_estimators"": 100, ""learning_rate"": 0.05, ""max_depth"": 2, ""min_samples_leaf"": 8}",35.08843,35.22669,35.36228,52.82213,14.81881,182,35.91209,69.40618,93.00941,17.59498,17,73.52941
+Carrot,1,Gradient Boosting,"{""n_estimators"": 60, ""learning_rate"": 0.03, ""max_depth"": 1, ""min_samples_leaf"": 8}",54.45630,54.58898,34.85892,46.28731,14.15772,182,35.21429,48.62661,56.76250,8.76133,17,46.47059
+Beans,1,Random Forest,"{""n_estimators"": 80, ""max_depth"": 3, ""min_samples_leaf"": 8}",62.11381,62.66949,52.27913,67.88027,16.15995,182,55.54945,92.57372,118.76003,19.69559,17,90.58824
+Cabbage,1,Gradient Boosting,"{""n_estimators"": 60, ""learning_rate"": 0.03, ""max_depth"": 1, ""min_samples_leaf"": 8}",26.11845,26.24153,20.93269,28.10986,14.42927,182,21.17582,35.89210,47.11918,9.35529,17,36.47059
+Brinjal,1,Random Forest,"{""n_estimators"": 80, ""max_depth"": 3, ""min_samples_leaf"": 8}",39.14275,39.43856,36.71273,48.18256,16.06499,182,38.13736,46.55370,58.86191,13.63671,17,42.94118
+Tomato,7,Gradient Boosting,"{""n_estimators"": 60, ""learning_rate"": 0.03, ""max_depth"": 1, ""min_samples_leaf"": 8}",69.91846,72.60805,72.32011,97.48440,32.57605,178,69.54494,146.92612,189.13624,43.25059,14,154.28571
+Carrot,7,Gradient Boosting,"{""n_estimators"": 100, ""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 5}",86.15791,88.96398,52.77716,72.00355,19.66257,178,54.37079,57.59165,67.11525,9.93369,14,47.50000
+Beans,7,Gradient Boosting,"{""n_estimators"": 60, ""learning_rate"": 0.03, ""max_depth"": 1, ""min_samples_leaf"": 8}",99.00264,105.25424,72.66559,89.22903,22.23451,178,78.65169,164.72072,214.35459,31.84653,14,176.42857
+Cabbage,7,Baseline,{},40.15890,40.15890,35.66854,47.92920,23.29367,178,35.66854,92.50000,106.82930,24.93696,14,92.50000
+Brinjal,7,Gradient Boosting,"{""n_estimators"": 100, ""learning_rate"": 0.05, ""max_depth"": 2, ""min_samples_leaf"": 8}",63.99374,67.61653,49.16341,64.56175,22.16618,178,53.08427,66.39749,84.59630,17.22122,14,75.35714

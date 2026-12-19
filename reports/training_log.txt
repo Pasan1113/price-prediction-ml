@@ -1,0 +1,22 @@
+Tomato 1d: Gradient Boosting | CV=35.09 | test=35.36 | new=69.41
+Carrot 1d: Gradient Boosting | CV=54.46 | test=34.86 | new=48.63
+Beans 1d: Random Forest | CV=62.11 | test=52.28 | new=92.57
+Cabbage 1d: Gradient Boosting | CV=26.12 | test=20.93 | new=35.89
+Brinjal 1d: Random Forest | CV=39.14 | test=36.71 | new=46.55
+Tomato 7d: Gradient Boosting | CV=69.92 | test=72.32 | new=146.93
+Carrot 7d: Gradient Boosting | CV=86.16 | test=52.78 | new=57.59
+Beans 7d: Gradient Boosting | CV=99.00 | test=72.67 | new=164.72
+Cabbage 7d: Baseline | CV=40.16 | test=35.67 | new=92.50
+Brinjal 7d: Gradient Boosting | CV=63.99 | test=49.16 | new=66.40
+{
+  "records": 1443,
+  "start_date": "2023-01-05",
+  "end_date": "2026-12-17",
+  "same_day_observations": 805,
+  "carried_forward": 638,
+  "flagged_interpolated": 32,
+  "historical_cutoff": "2026-11-23",
+  "retrospective_test_start": "2026-02-13",
+  "sha256": "63c30118270944ad25ac2372dcd305f1139210b298f707e1ac926f394cf5a675",
+  "sklearn_version": "1.8.0"
+}
