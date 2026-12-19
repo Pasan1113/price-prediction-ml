@@ -1,8 +1,8 @@
-# AgriLanka Price Prediction — Cloud Phase 02
+# AgriLanka Price Prediction — Cloud Phase 03
 
 FastAPI microservice forecasting Dambulla wholesale vegetable prices for 1 or 7 calendar days.
 
-**Phase 02 adds the GitHub Actions daily dataset refresh workflow.** Read README_PHASE02.md for publishing and manual workflow testing. The schedule activates once this workflow is pushed to the default branch of an Actions-enabled repository. Render deployment and weekly retraining remain later phases. The bundled dataset and ten model artifacts are retained without retraining.
+**Phase 03 adds weekly model retraining with quality-gated publication.** Read README_PHASE03.md for the new workflow and manual testing. Daily dataset refresh remains independent. The bundled dataset and original active models are retained; only an approved scheduled retraining run can replace the active bundle in Git. Render deployment remains a later phase.
 
 ## 1. Test locally (Windows PowerShell, Python 3.12 64-bit)
 
@@ -68,7 +68,7 @@ The `render.yaml` Blueprint is ready for the linked repository, with these setti
 
 Build-time checks ensure the dataset, model metadata, features, and prediction matrix are valid before successful deployment. Only one worker is started; this avoids duplicating loaded model memory. The API is public/read-only and no CORS wildcard or secrets are added. Preserve the Spring Boot service's existing URL paths; the base URL switches only after actual deployment.
 
-Render's free service sleeps after inactivity; its filesystem is ephemeral. Keep the authoritative cleaned dataset and model artifacts in Git, not only in the Render container. Daily dataset updates run in GitHub Actions once the Phase 02 workflow is activated. Weekly retraining will be added in Phase 03. We will only deploy updated, tested artifacts, not edit the running service's filesystem.
+Render's free service sleeps after inactivity; its filesystem is ephemeral. Keep the authoritative cleaned dataset and model artifacts in Git, not only in the Render container. Daily dataset updates run in GitHub Actions once the Phase 02 workflow is activated. Weekly retraining runs in GitHub Actions once the Phase 03 workflow is activated. We will only deploy updated, tested artifacts, not edit the running service's filesystem.
 
 Official documentation: https://render.com/docs/blueprint-spec
 https://render.com/docs/python-version
@@ -88,7 +88,7 @@ The health check does not claim the market dataset is current; it confirms the s
 ## Next phases
 
 2. Daily GitHub Actions dataset refresh — implementation complete; remote workflow testing pending.
-3. Weekly retraining and model promotion checks.
+3. Weekly retraining and model promotion checks — implementation complete; remote workflow testing pending.
 4. Render deployment.
 5. Spring Boot/Flutter cloud connection.
 6. End-to-end and scheduled-job monitoring.

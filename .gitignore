@@ -21,3 +21,6 @@ Thumbs.db
 # Keep data/cleaned_prices.csv and models/final_v5/*.pkl tracked.
 # Optional local packaging
 *.zip
+
+# Weekly candidate staging (never commit this directory).
+.retraining/

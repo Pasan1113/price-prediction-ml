@@ -1,0 +1,10 @@
+2026-12-19 — Weekly retraining verification
+PASS: 9 weekly retraining safety tests (including gate, skip, tamper protection, simulated promotion).
+PASS: 34 combined regression tests (13 daily, 8 original, 4 API, 9 weekly).
+PASS: Full actual evaluate-only training on 1,443 rows; all 10 staged models created.
+PASS: Staged cloud verifier and all 4 live HTTP tests.
+QUALITY GATE: rejected (normalized candidate 1.0136 vs incumbent 0.9798; Tomato 7d and Cabbage 7d exceed individual limits).
+PASS: Evaluate-only mode and normal no-new-data mode made no changes to active models.
+PASS: YAML syntax/verification gate ordering and local Git remote simulation (approved bundle only; no force).
+PASS: Current artifact and dataset bytes unchanged from Phase 02.
+Not tested: user's actual GitHub runner, cron firing, Render deployment. Successful approval/commit tested with simulated data/files, not claimed for the rejected real candidate.

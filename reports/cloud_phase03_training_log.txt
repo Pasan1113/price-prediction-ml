@@ -1,0 +1,24 @@
+Tomato 1d | candidate 52.05 | incumbent 52.05 | baseline 53.49
+Carrot 1d | candidate 39.06 | incumbent 39.06 | baseline 38.10
+Beans 1d | candidate 59.84 | incumbent 59.84 | baseline 63.25
+Cabbage 1d | candidate 32.11 | incumbent 31.54 | baseline 31.83
+Brinjal 1d | candidate 32.52 | incumbent 31.88 | baseline 32.46
+Tomato 7d | candidate 102.75 | incumbent 84.67 | baseline 83.02
+Carrot 7d | candidate 81.74 | incumbent 82.40 | baseline 79.31
+Beans 7d | candidate 89.34 | incumbent 89.34 | baseline 99.14
+Cabbage 7d | candidate 74.08 | incumbent 67.93 | baseline 67.93
+Brinjal 7d | candidate 46.92 | incumbent 46.92 | baseline 50.95
+Historical dataset loaded successfully
+Total rows: 1443
+Latest date: 2026-12-17 00:00:00
+Cloud readiness verified: 10 models, 1443 records, latest 2026-12-17
+test_health_and_model_status (test_cloud.CloudHTTPTests.test_health_and_model_status) ... ok
+test_history_matrix (test_cloud.CloudHTTPTests.test_history_matrix) ... ok
+test_invalid_request (test_cloud.CloudHTTPTests.test_invalid_request) ... ok
+test_prediction_matrix (test_cloud.CloudHTTPTests.test_prediction_matrix) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.581s
+
+OK
+RETRAIN STATUS: evaluation_only
